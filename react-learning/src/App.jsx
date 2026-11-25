@@ -22,8 +22,33 @@ import StudentPage from "./components/Routing/StudentPage";
 import DyanamicRouting from "./components/Routing/DyanamicRouting";
 import MoviePage from "./components/Routing/MoviePage";
 
+import PropsDemo1 from "./components/props/PropsDemo1";
+import PropsDemo2 from "./components/props/PropsDemo2";
+import PropsDemo3 from "./components/props/PropsDemo3";
+import PropsDemo4 from "./components/props/PropsDemo4";
+import PropsDemo5 from "./components/props/PropsDemo5";
+import PropsDemo6 from "./components/props/PropsDemo6";
 
 const App = () => {
+  let name = "Jinendra";
+
+  let data = [
+    {
+      id: 101,
+      name: "Jinendra",
+      age: 22,
+    },
+    {
+      id: 102,
+      name: "Bansari",
+      age: 22,
+    },
+    {
+      id: 102,
+      name: "Dhruv",
+      age: 26,
+    },
+  ];
   return (
     <div>
       {/* <h1>App Component called....</h1> */}
@@ -32,30 +57,47 @@ const App = () => {
 
       {/* <ComponentDemo2></ComponentDemo2> */}
       {/* <ComponentDemo3/> */}
-    
+
       {/* <MapDemo1/> */}
       {/* <MapDemo2/> */}
       {/* <MapDemo3/> */}
-    {/* <MapDemo4/> */}
-    {/* <MapDemo5/> */}
-    {/* <MapDemo6/> */}
+      {/* <MapDemo4/> */}
+      {/* <MapDemo5/> */}
+      {/* <MapDemo6/> */}
 
-    {/* <CrDemo1/> */}
-    {/* <DemoNavbar/>
+      {/* <CrDemo1/> */}
+      {/* <DemoNavbar/>
     <CrDemo2/>
     <CrDemo3/> */}
 
-    {/* <NotificationCR/> */}
+      {/* <NotificationCR/> */}
 
-      <Navbar/>
-    <Routes>
-      <Route path="/routingDemo1" element={<RoutingDemo1/>}></Route>
-      <Route path="/home" element={<Home/>}></Route>
-      <Route path="/contact" element={<Contact/>}></Route>
-      <Route path="/dynamic" element={<DyanamicRouting/>}/>
-      <Route path="/student/:id" element={<StudentPage/>} />
-      <Route path="/movie/:id" element={<MoviePage/>} />
-    </Routes>
+      {/* <Navbar/> */}
+
+      {/* <PropsDemo1 name="Harsh"/> */}
+      {/* <PropsDemo2 name="Dhruv" age={26} city="Modasa" /> */}
+      {/* <PropsDemo3 id={101} name="Bansari" /> */}
+
+      {/* <PropsDemo4 id={101} name={name} age={26} />
+      <PropsDemo4 id={101} name="Dhruv" age={26} />
+      <PropsDemo4 id={101} name="Dhruv" age={26} /> */}
+      {/* {
+        data.map((d)=>{
+          return <PropsDemo4 id={d.id} name={d.name.toUpperCase()} age={d.age}/>
+        })
+      } */}
+
+      {/* <PropsDemo5 data={data[0]} /> */}
+      <PropsDemo6 num={[10,20,30,40,50,60]}/>
+
+      <Routes>
+        <Route path="/routingDemo1" element={<RoutingDemo1 />}></Route>
+        <Route path="/home" element={<Home />}></Route>
+        <Route path="/contact" element={<Contact />}></Route>
+        <Route path="/dynamic" element={<DyanamicRouting />} />
+        <Route path="/student/:id" element={<StudentPage />} />
+        <Route path="/movie/:id" element={<MoviePage />} />
+      </Routes>
     </div>
   );
 };
