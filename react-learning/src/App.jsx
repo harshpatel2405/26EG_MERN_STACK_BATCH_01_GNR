@@ -28,6 +28,11 @@ import PropsDemo3 from "./components/props/PropsDemo3";
 import PropsDemo4 from "./components/props/PropsDemo4";
 import PropsDemo5 from "./components/props/PropsDemo5";
 import PropsDemo6 from "./components/props/PropsDemo6";
+import PropsDemo7 from "./components/props/PropsDemo7";
+import PropsDemo8 from "./components/props/PropsDemo8";
+import PropsDemo9 from "./components/props/PropsDemo9";
+import PropsDemo10Parent from "./components/props/PropsDemo10Parent";
+import PropsDemo11 from "./components/props/PropsDemo11";
 
 const App = () => {
   let name = "Jinendra";
@@ -49,6 +54,11 @@ const App = () => {
       age: 26,
     },
   ];
+
+  function alertMessage() {
+    alert("HELLO THIS IS ALERT MESSAGE");
+  }
+
   return (
     <div>
       {/* <h1>App Component called....</h1> */}
@@ -88,7 +98,28 @@ const App = () => {
       } */}
 
       {/* <PropsDemo5 data={data[0]} /> */}
-      <PropsDemo6 num={[10,20,30,40,50,60]}/>
+      {/* <PropsDemo6 num={[10,20,30,40,50,60]}/> */}
+
+      {/* <PropsDemo7/>
+      <PropsDemo7 name="Harsh"/>
+      <PropsDemo7 name="Harsh" age = {22}/>
+      <PropsDemo7 name="Harsh" age = {22} address ="Khambhat"/> */}
+
+      {/* <PropsDemo8  functionPassed = {alertMessage}/> */}
+
+      {/* <PropsDemo9 name="Harsh"/> */}
+
+      {/* <PropsDemo10Parent /> */}
+
+      <PropsDemo11>
+        <h1>This is heading 1</h1>
+        <h2>This is heading 2</h2>
+      </PropsDemo11>
+
+      <PropsDemo11>lkjhsdfvkbdfvhjbdhj</PropsDemo11>
+      <PropsDemo11>
+        <PropsDemo1></PropsDemo1>
+      </PropsDemo11>
 
       <Routes>
         <Route path="/routingDemo1" element={<RoutingDemo1 />}></Route>

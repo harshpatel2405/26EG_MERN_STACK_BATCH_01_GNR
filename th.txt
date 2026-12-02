@@ -77,3 +77,32 @@ npm run dev
 
 index.html 
 main.jsx 
+
+Default Props and Fallback Values	    High
+Passing Functions as Props	            Very High
+Parent-to-Child Communication       	High
+Child-to-Parent Communication	        Very High
+Callback Functions	                    Very High
+Children Props (props.children)	        High
+Props Are Read-Only	                    High
+Component Composition using Props	    High
+
+Nested Rotuting 
+
+Basic UseState 
+
+Event Handling 
+
+
+then props again 
+proptypes , 
+propDriling , 
+Render Props 
+
+Forms and Controlled Component 
+
+Form Validation 
+
+USe Effect 
+
+API 
