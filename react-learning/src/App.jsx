@@ -37,6 +37,9 @@ import DashboardLayout from "./components/Routing/DashboardLayout";
 import Students from "./components/Routing/Students";
 import Courses from "./components/Routing/Courses";
 import StudentDetails from "./components/Routing/StudentDetails";
+import UseStateDemo1 from "./components/UseState/UseStateDemo1";
+import UseStateDemo2 from "./components/UseState/UseStateDemo2";
+import UseStateDemo3 from "./components/UseState/UseStateDemo3";
 
 const App = () => {
   let name = "Jinendra";
@@ -124,6 +127,10 @@ const App = () => {
       {/* <PropsDemo11>
         <PropsDemo1></PropsDemo1>
       </PropsDemo11> */}
+
+      {/* <UseStateDemo1/> */}
+      {/* <UseStateDemo2/> */}
+      <UseStateDemo3/>
 
       <Routes>
         <Route path="/routingDemo1" element={<RoutingDemo1 />}></Route>

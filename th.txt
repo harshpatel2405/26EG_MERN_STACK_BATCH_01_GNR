@@ -90,6 +90,15 @@ Component Composition using Props	    High
 Nested Rotuting 
 
 Basic UseState 
+Session	Topics	Time
+1	Introduction to State, useState syntax, destructuring, likes/setLikes	
+2	Number, String and Boolean states	
+3	Multiple useState variables, updating state, previous state	
+4	Array state – add, delete, update	
+5	Object and Array of Objects	
+6	Spread operator and nested objects	
+7	Re-rendering, batching, lazy initialization, rules and mistakes	
+8	Practical coding and student exercises	
 
 Event Handling 
 
