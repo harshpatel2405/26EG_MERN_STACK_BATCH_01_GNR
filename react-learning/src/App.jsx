@@ -33,6 +33,10 @@ import PropsDemo8 from "./components/props/PropsDemo8";
 import PropsDemo9 from "./components/props/PropsDemo9";
 import PropsDemo10Parent from "./components/props/PropsDemo10Parent";
 import PropsDemo11 from "./components/props/PropsDemo11";
+import DashboardLayout from "./components/Routing/DashboardLayout";
+import Students from "./components/Routing/Students";
+import Courses from "./components/Routing/Courses";
+import StudentDetails from "./components/Routing/StudentDetails";
 
 const App = () => {
   let name = "Jinendra";
@@ -111,15 +115,15 @@ const App = () => {
 
       {/* <PropsDemo10Parent /> */}
 
-      <PropsDemo11>
+      {/* <PropsDemo11>
         <h1>This is heading 1</h1>
         <h2>This is heading 2</h2>
-      </PropsDemo11>
+      </PropsDemo11> */}
 
-      <PropsDemo11>lkjhsdfvkbdfvhjbdhj</PropsDemo11>
-      <PropsDemo11>
+      {/* <PropsDemo11>lkjhsdfvkbdfvhjbdhj</PropsDemo11> */}
+      {/* <PropsDemo11>
         <PropsDemo1></PropsDemo1>
-      </PropsDemo11>
+      </PropsDemo11> */}
 
       <Routes>
         <Route path="/routingDemo1" element={<RoutingDemo1 />}></Route>
@@ -128,6 +132,14 @@ const App = () => {
         <Route path="/dynamic" element={<DyanamicRouting />} />
         <Route path="/student/:id" element={<StudentPage />} />
         <Route path="/movie/:id" element={<MoviePage />} />
+
+        <Route path="/dashboard" element={<DashboardLayout />}>
+          <Route index element={<Home />} />
+          <Route path="students" element={<Students />}>
+            <Route path="details/:id" element={<StudentDetails />} />
+          </Route>
+          <Route path="courses" element={<Courses />} />
+        </Route>
       </Routes>
     </div>
   );
