@@ -15,7 +15,7 @@ import DemoNavbar from "./components/Conditional Rendering/DemoNavbar";
 import NotificationCR from "./components/Conditional Rendering/NotificationCR";
 import { Route, Routes } from "react-router-dom";
 import RoutingDemo1 from "./components/Routing/RoutingDemo1";
-import Navbar from "./components/Routing/Navbar";
+import Navbar from "./components/Navbar";
 import Home from "./components/Routing/Home";
 import Contact from "./components/Routing/Contact";
 import StudentPage from "./components/Routing/StudentPage";
@@ -40,6 +40,10 @@ import StudentDetails from "./components/Routing/StudentDetails";
 import UseStateDemo1 from "./components/UseState/UseStateDemo1";
 import UseStateDemo2 from "./components/UseState/UseStateDemo2";
 import UseStateDemo3 from "./components/UseState/UseStateDemo3";
+import UseStateDemo4 from "./components/UseState/UseStateDemo4";
+import ErrorPage from "./components/ErrorPage";
+import UseStateDemo5 from "./components/UseState/UseStateDemo5";
+import UseStateDemo6 from "./components/UseState/UseStateDemo6";
 
 const App = () => {
   let name = "Jinendra";
@@ -68,6 +72,7 @@ const App = () => {
 
   return (
     <div>
+      <Navbar />
       {/* <h1>App Component called....</h1> */}
       {/* <ComponentDemo1></ComponentDemo1> */}
       {/* <ComponentDemo1 /> */}
@@ -128,25 +133,36 @@ const App = () => {
         <PropsDemo1></PropsDemo1>
       </PropsDemo11> */}
 
-      {/* <UseStateDemo1/> */}
-      {/* <UseStateDemo2/> */}
-      <UseStateDemo3/>
-
       <Routes>
-        <Route path="/routingDemo1" element={<RoutingDemo1 />}></Route>
-        <Route path="/home" element={<Home />}></Route>
-        <Route path="/contact" element={<Contact />}></Route>
+        {/* USESTATE ROUTES */}
+        <Route path="/state1" element={<UseStateDemo1 />} />
+        <Route path="/state2" element={<UseStateDemo2 />} />
+        <Route path="/state3" element={<UseStateDemo3 />} />
+        <Route path="/state4" element={<UseStateDemo4 />} />
+        <Route path="/state5" element={<UseStateDemo5 />} />
+        <Route path="/state6" element={<UseStateDemo6 />} />
+
+        {/* ROUTING DEMOS */}
+        <Route path="/routingDemo1" element={<RoutingDemo1 />} />
+        <Route path="/home" element={<Home />} />
+        <Route path="/contact" element={<Contact />} />
         <Route path="/dynamic" element={<DyanamicRouting />} />
         <Route path="/student/:id" element={<StudentPage />} />
         <Route path="/movie/:id" element={<MoviePage />} />
 
+        {/* NESTED ROUTING */}
         <Route path="/dashboard" element={<DashboardLayout />}>
           <Route index element={<Home />} />
+
           <Route path="students" element={<Students />}>
             <Route path="details/:id" element={<StudentDetails />} />
           </Route>
+
           <Route path="courses" element={<Courses />} />
         </Route>
+
+        {/* 404 ERROR ROUTE - ALWAYS LAST */}
+        <Route path="*" element={<ErrorPage />} />
       </Routes>
     </div>
   );
