@@ -34,7 +34,7 @@ const Navbar = () => {
     {
       title: "useState",
       icon: "🔄",
-      items: Array.from({ length: 7 }, (_, i) => ({
+      items: Array.from({ length: 10 }, (_, i) => ({
         name: `useState Demo ${i + 1}`,
         path: `/state${i + 1}`,
       })),
