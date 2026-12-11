@@ -39,6 +39,14 @@ const Navbar = () => {
         path: `/state${i + 1}`,
       })),
     },
+    {
+      title: "Events",
+      icon: "🔄",
+      items: Array.from({ length: 10}, (_, i) => ({
+        name: `Event Demo ${i + 1}`,
+        path: `/event${i + 1}`,
+      })),
+    },
 
     // ADD FUTURE TOPICS HERE
     // {

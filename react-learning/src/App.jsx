@@ -51,6 +51,7 @@ import UseStateDemo10 from "./components/UseState/UseStateDemo10";
 import UseStateDemo11 from "./components/UseState/UseStateDemo11";
 import UseStateDemo12 from "./components/UseState/UseStateDemo12";
 import UseStateDemo13 from "./components/UseState/UseStateDemo13";
+import EventDemo1 from "./components/Events and handling/EventDemo1";
 
 const App = () => {
   let name = "Jinendra";
@@ -155,6 +156,8 @@ const App = () => {
         <Route path="/state11" element={<UseStateDemo11 />} />
         <Route path="/state12" element={<UseStateDemo12 />} />
         <Route path="/state13" element={<UseStateDemo13 />} />
+
+        <Route path='/event1' element={<EventDemo1/>}/>
 
         {/* ROUTING DEMOS */}
         <Route path="/routingDemo1" element={<RoutingDemo1 />} />
