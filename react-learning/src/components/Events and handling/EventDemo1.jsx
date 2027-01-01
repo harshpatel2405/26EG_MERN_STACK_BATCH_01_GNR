@@ -1,8 +1,7 @@
 import React, { useState } from "react";
 
 const EventDemo1 = () => {
-
-const [name , setname] =useState("")
+  const [name, setname] = useState("");
 
   function getData(e) {
     console.log(e);
@@ -12,7 +11,7 @@ const [name , setname] =useState("")
   }
 
   function handleChange(e) {
-    setname(e.target.value)
+    setname(e.target.value);
     console.log(e);
     console.log(e.target);
     console.log(e.target.value);
@@ -23,7 +22,7 @@ const [name , setname] =useState("")
     <div>
       <button onClick={getData}>Get data</button>
 
-<h1>Name : {name}</h1>
+      <h1>Name : {name}</h1>
       <input type="text" placeholder="Enter name" onChange={handleChange} />
     </div>
   );
