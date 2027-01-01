@@ -56,6 +56,7 @@ import EventDemo2 from "./components/Events and handling/EventDemo2";
 import EventDemo3 from "./components/Events and handling/EventDemo3";
 import EventDemo4 from "./components/Events and handling/EventDemo4";
 import EventDemo5 from "./components/Events and handling/EventDemo5";
+import FormDemo1 from "./components/Forms/FormDemo1";
 
 const App = () => {
   let name = "Jinendra";
@@ -167,6 +168,8 @@ const App = () => {
         <Route path='/event4' element={<EventDemo4/>}/>
         <Route path='/event5' element={<EventDemo5/>}/>
 
+        <Route path="/form1" element={<FormDemo1/>}/>
+
         {/* ROUTING DEMOS */}
         <Route path="/routingDemo1" element={<RoutingDemo1 />} />
         <Route path="/home" element={<Home />} />
@@ -192,5 +195,6 @@ const App = () => {
     </div>
   );
 };
+
 
 export default App;

@@ -42,9 +42,17 @@ const Navbar = () => {
     {
       title: "Events",
       icon: "🔄",
-      items: Array.from({ length: 10}, (_, i) => ({
+      items: Array.from({ length: 5}, (_, i) => ({
         name: `Event Demo ${i + 1}`,
         path: `/event${i + 1}`,
+      })),
+    },
+    {
+      title: "Form",
+      icon: "🔄",
+      items: Array.from({ length: 10}, (_, i) => ({
+        name: `Form Demo ${i + 1}`,
+        path: `/form${i + 1}`,
       })),
     },
 
